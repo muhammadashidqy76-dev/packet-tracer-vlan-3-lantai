@@ -160,16 +160,6 @@ packet-tracer-vlan-3-lantai/
 
 VLAN, 802.1Q trunking, inter-VLAN routing, router-on-a-stick, subinterface, native VLAN, IP addressing, subnetting, network segmentation, Cisco IOS CLI, Cisco Packet Tracer
 
-## Rencana lanjutan
-
-Topologi ini menjadi dasar **Project 2**, yang menambahkan:
-
-- DHCP relay (`ip helper-address`) agar PC mendapat IP otomatis
-- ACL untuk membatasi akses antar-departemen (misalnya Guest hanya boleh ke internet)
-- NAT/PAT ke jaringan "internet"
-- Hardening (SSH, port security, shutdown port tidak terpakai)
-- Skenario troubleshooting (gejala, diagnosa, dan perbaikan)
-
 ## Penulis
 
 Moch Hasbi Ashidqy
